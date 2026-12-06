@@ -1,0 +1,76 @@
+# Arctic Explorer project status
+
+Last updated: 2026-12-06
+
+## Current state
+
+Arctic Explorer is a local browser game where a penguin explores procedural Antarctic and Arctic oceans.
+
+Completed:
+
+- Third-person penguin movement on ice and underwater.
+- Mouse-directed swimming: point up or down to control depth while holding W or right mouse.
+- Clickable fish collection with obstruction and distance checks.
+- Fish-eating tracker, health recovery, saved progress, and level-ups every 10 fish.
+- Arctic and Antarctic region switching.
+- Icebergs with climb and swim-around collision behavior.
+- Antarctic penguin colonies and seals.
+- Arctic polar bears, walruses, and seals.
+- Predator warnings, pursuit, damage, recovery protection, and rescue to starting ice.
+- Two open shipwrecks per region: The Aurora and The Endeavour.
+- Twelve underwater hoop routes per region.
+- Large blue whales and dangerous killer whales.
+- Local map, field notes, touch controls, pause screen, and synthesized ambient sound.
+- Local launcher and loopback server.
+- Regression tests and Edge browser smoke tests.
+
+## Verification
+
+- `npm test` passes.
+- `node browser-smoke.mjs` passes in headless Edge.
+- Browser smoke coverage includes mouse depth control, real fish clicks, level-up, predator rescue, hoop traversal, wreck discovery, pole switching, persistence, pause, and responsive layout.
+
+## Current design decisions
+
+- Fish are collected by left-clicking when within 9 meters and not behind an obstacle.
+- Holding W or right mouse propels the penguin toward the mouse aim direction.
+- Contact with a predator costs one health point; losing all health returns the penguin to safe starting ice.
+- Fish, level progress, hoops, and notes persist in browser local storage. Position and health reset on a rescue or region switch.
+- The game remains a stylized, offline-friendly local WebGL experience rather than a networked simulation.
+
+## Next useful work
+
+1. Improve underwater visibility and lighting around wreck interiors.
+2. Add distinct fish species with different values and movement patterns.
+3. Add a clearer predator distance indicator and a short warning sound.
+4. Add more iceberg geometry and optional hidden caves.
+5. Add a lightweight settings panel for mouse sensitivity, graphics quality, and sound.
+6. Add a formal release checklist and versioned save-data migration.
+
+## Incremental feature requests
+
+Use this log for small requests. Add a row before implementation, then move it through `Planned`, `In progress`, `Done`, or `Deferred`.
+
+| ID | Request | Status | Notes |
+| --- | --- | --- | --- |
+| FEAT-001 | Click fish to eat and track fish-based levels | Done | Added to the current build. |
+| FEAT-002 | Aim swimming and depth with the mouse | Done | Hold W or right mouse while pointing. |
+| FEAT-003 | Avoid seals, polar bears, and killer whales | Done | Includes warnings, damage, boost escape, and rescue. |
+| FEAT-004 | Explore shipwrecks and pass through more hoops | Done | Two wrecks and twelve hoops per region. |
+| FEAT-005 | Add huge whales and dangerous killer whales | Done | Blue whales are peaceful; orcas are predators. |
+| FEAT-006 | Improve wreck interiors and underwater lighting | Planned | Keep scope to a focused visual pass. |
+
+### Request template
+
+Copy this block for each new small request:
+
+```md
+| FEAT-### | Short request | Planned | Acceptance criteria: ... |
+```
+
+## Working agreement
+
+- Keep requests small enough to implement and verify independently.
+- Update this file whenever a feature is requested, completed, deferred, or materially redesigned.
+- Run the relevant tests after each implementation slice.
+- Record player-facing behavior and controls here so README instructions can be updated deliberately.
