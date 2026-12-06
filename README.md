@@ -1,0 +1,64 @@
+# Polar Drift / Arctic Explorer
+
+A local 3D penguin exploration game in `C:\local\artic-explorer`. The original `C:\local\abyssal-garden` remains unchanged.
+
+## Start or update
+
+Double-click **Start-Explorer.cmd**, keep the terminal open, and visit **http://localhost:4173** in Chrome or Edge. If the server is already running, refresh the game with **Ctrl+F5** to load this update.
+
+Alternatively:
+
+```powershell
+cd C:\local\artic-explorer
+npm install
+npm start
+```
+
+Node.js 20 or newer and WebGL 2 hardware acceleration are required. After installation the game works offline through its local server. Stop with Ctrl+C. Do not open index.html directly.
+
+## Controls
+
+- **Move the mouse** to steer: cursor left/right turns; cursor above/below the middle aims up/down. Center the cursor to swim level.
+- Hold **W** or the **right mouse button** to swim in the aimed direction. Release to stop propelling. S moves backward; A/D strafe.
+- **Left-click a fish** to eat it when within 9 meters and unobstructed. Gold fish respawn after 22 seconds. You cannot eat through ice or wreck structures.
+- **Shift** boosts swimming speed to escape predators.
+- **Space** jumps on ice or climbs a nearby iceberg when at the surface. Walk off ice to enter the water.
+- **P** / top buttons switch poles. **R** returns to safe starting ice. **Esc** pauses.
+- Mouse wheel adjusts camera distance. Arrow keys are an alternative for turning and adjusting swim pitch.
+- Touch: move a finger over the ocean to steer, use Forward and Boost controls, and tap fish.
+
+## Fish, levels, and survival
+
+The tracker records total fish eaten. Every **10 fish** earns another level. Eating also restores one health point, up to three. Levels are milestones; they do not change movement speed or predator difficulty.
+
+Polar bears patrol Arctic ice. Seals and killer whales patrol and chase in their habitats. Red dots on the map mark predators; an on-screen warning appears during pursuit. Shift lets you outswim them. Contact costs one health point, followed by four seconds of recovery protection. Losing all health returns you to starting ice with full health and six seconds of protection. Fish totals and levels are retained.
+
+Fish totals, levels, discovery notes, and completed hoops save in this browser's local storage and persist across region switches and reloads. Health and position reset. Clearing browser site data clears your progress.
+
+## Explore
+
+Each polar region contains:
+
+- **Two huge peaceful blue whales** and **two dangerous killer whales**.
+- **Two broken shipwrecks**, The Aurora (northwest) and The Endeavour (southeast). Brown rectangles on the map show them. Swim into the open hulls, around the ribs, mast, wheel, and cargo.
+- **Twelve hoops** at varied depths, including a route into The Aurora. Pass through the opening to count a hoop; proximity alone does not count. Cleared hoops turn gold. Each hoop counts once per region.
+- Fish schools, seals, and icebergs. Antarctic colonies have penguins; Arctic ice has polar bears and walruses. Your playable penguin is a fictional northern visitor.
+
+The starting iceberg is safe. Map dots: red = predators, blue = peaceful whales, orange triangle = you; small gold/mint dots = hoops.
+
+## Source and checks
+
+Abyssal Garden was reviewed for its procedural world, underwater rendering, and movement. This is an independent Three.js/WebGL 2 implementation; no original code/assets were copied. Three.js is MIT licensed (node_modules/three/LICENSE).
+
+- `game.js`: rendering, inputs, fish picking, wildlife AI, camera, interface.
+- `physics.js`: player movement and iceberg collision.
+- `gameplay.js`: progression, fish eligibility, mouse steering, hoop crossing, threat rules.
+- `ocean.js`: shipwrecks, whales, and hoop layout.
+- `index.html`, `style.css`: interface and controls.
+- `server.mjs`: local loopback server (PORT overrides port 4173).
+
+Run **npm test** for regression tests. Run **node browser-smoke.mjs** for headless Edge tests and screenshots; this uses temporary port 4175 and shuts down afterward. Browser tests exercise real fish clicks, mouse-directed dives/rises, level-up, predator rescue, hoop traversal, wreck discovery, saved progress, and pole switching. Explicit `?test` mode exposes test-only scene positioning helpers; normal play does not expose them.
+
+This is stylized gameplay: the play area has a 105-meter radius; ice collision uses circular platforms with tapered bases. Wrecks are open swim-through scenery, and their decorative parts do not block player movement. Predator behavior uses proximity and habitat, without terrain pathfinding. Wildlife behavior is designed for gameplay rather than simulation.
+
+# artic-explorer
