@@ -41,7 +41,7 @@ Completed:
 ## Next useful work
 
 1. Improve underwater visibility and lighting around wreck interiors.
-2. Add distinct fish species with different values and movement patterns.
+2. Add collectible shell items or crab interactions beyond discovery notes.
 3. Add a clearer predator distance indicator and a short warning sound.
 4. Add more iceberg geometry and optional hidden caves.
 5. Add a lightweight settings panel for mouse sensitivity, graphics quality, and sound.
@@ -59,6 +59,7 @@ Use this log for small requests. Add a row before implementation, then move it t
 | FEAT-004 | Explore shipwrecks and pass through more hoops | Done | Two wrecks and twelve hoops per region. |
 | FEAT-005 | Add huge whales and dangerous killer whales | Done | Blue whales are peaceful; orcas are predators. |
 | FEAT-006 | Improve wreck interiors and underwater lighting | Planned | Keep scope to a focused visual pass. |
+| FEAT-007 | Add fish species, crabs, ring completion resets, and iceberg fish prizes | Done | Anchovies, salmon, lanternfish, bottom crabs, repeatable ring sets, and saved iceberg prizes. |
 
 ### Request template
 

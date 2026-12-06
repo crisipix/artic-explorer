@@ -20,7 +20,7 @@ Node.js 20 or newer and WebGL 2 hardware acceleration are required. After instal
 
 - **Move the mouse** to steer: cursor left/right turns; cursor above/below the middle aims up/down. Center the cursor to swim level.
 - Hold **W** or the **right mouse button** to swim in the aimed direction. Release to stop propelling. S moves backward; A/D strafe.
-- **Left-click a fish** to eat it when within 9 meters and unobstructed. Gold fish respawn after 22 seconds. You cannot eat through ice or wreck structures.
+- **Left-click a fish** to eat it when within 9 meters and unobstructed. Silver anchovies are worth 1 point, rose salmon 2 points, and glowing lanternfish 3 points. Fish respawn after 22 seconds. You cannot eat through ice or wreck structures.
 - **Shift** boosts swimming speed to escape predators.
 - **Space** jumps on ice or climbs a nearby iceberg when at the surface. Walk off ice to enter the water.
 - **P** / top buttons switch poles. **R** returns to safe starting ice. **Esc** pauses.
@@ -42,6 +42,8 @@ Each polar region contains:
 - **Two huge peaceful blue whales** and **two dangerous killer whales**.
 - **Two broken shipwrecks**, The Aurora (northwest) and The Endeavour (southeast). Brown rectangles on the map show them. Swim into the open hulls, around the ribs, mast, wheel, and cargo.
 - **Twelve hoops** at varied depths, including a route into The Aurora. Pass through the opening to count a hoop; proximity alone does not count. Cleared hoops turn gold. Each hoop counts once per region.
+- Completing every hoop in a region resets that region's hoops and awards a large fish prize on an iceberg. The tracker keeps the number of completed ring sets and prizes.
+- **Crabs** move along the deep ocean floor. Swim close to a crab garden to add it to your field notes.
 - Fish schools, seals, and icebergs. Antarctic colonies have penguins; Arctic ice has polar bears and walruses. Your playable penguin is a fictional northern visitor.
 
 The starting iceberg is safe. Map dots: red = predators, blue = peaceful whales, orange triangle = you; small gold/mint dots = hoops.
