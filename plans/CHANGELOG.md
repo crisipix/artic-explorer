@@ -1,5 +1,9 @@
 # Running changelog
 
+## 2026-12-07 — FEAT-014 environment detail validated
+
+Added faceted, snow-capped ice surfaces with fracture detail; a displaced rippled seabed; instanced pebbles, sponges and sea fans; and animated underwater sunlight/caustic lighting. Existing collision and fish rules remain unchanged. All 18 unit tests and five browser suites pass, including offline, mobile and WebGL recovery checks.
+
 ## 2026-12-06 — Phase 5 published and live verified; joystick requested
 
 Phase 5 pushed as `6b1c9d2`; [Pages run 47749660063](https://github.com/crisipix/artic-explorer/actions/runs/47749660063) succeeded. Live github.io browser verification passed for rendering, pole switching, graphics preference/resolution, manifest and offline saved-progress reload.

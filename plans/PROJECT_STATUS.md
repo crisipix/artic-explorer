@@ -1,6 +1,6 @@
 # Arctic Explorer project status
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 ## Current state
 
@@ -26,6 +26,7 @@ Completed:
 - GitHub Actions production build and Pages deployment at https://crisipix.github.io/artic-explorer/.
 - Multi-touch controls, safe-area layout, installable PWA and versioned offline caching.
 - Fullscreen, viewport/orientation handling, graphics context recovery and saved Auto/Low/High quality settings.
+- Detailed iceberg surfaces, rippled seabed, clustered underwater flora and pebbles, and animated underwater sunlight shafts/caustics.
 
 ## Verification
 
@@ -83,6 +84,12 @@ Baseline: all 14 tests and headless Edge desktop smoke passed on 2026-12-06.
 Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRATION.md.
 
 ### Request template
+
+## Environment detail requested 2026-12-06
+
+| ID | Request | Status | Acceptance |
+| --- | --- | --- | --- |
+| FEAT-014 | Detailed icebergs, seabed and underwater sunlight | Done | Sculpted ice faces, snow/cracks, rippled ground, clustered seabed detail, animated light shafts and caustics. Collision, fish targeting, controls, mobile and offline checks pass. |
 
 Copy this block for each new small request:
 
