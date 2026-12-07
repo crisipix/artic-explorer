@@ -19,6 +19,8 @@ Additional checks: `node mobile-smoke.mjs` tests real emulated touch input; `nod
 
 Use **Fullscreen** during play to fill the display; supported browsers also attempt landscape orientation. Use **Exit fullscreen** to return. When fullscreen is unavailable, normal play still works. A graphics interruption pauses play; after recovery choose Continue exploring. `node viewport-smoke.mjs` checks fullscreen, resizing and actual WebGL context recovery.
 
+In **Pause / help**, choose **Graphics: Auto, Low, or High**. Auto adjusts rendering resolution when sustained frame timing changes; Low favors smoother play and High favors sharpness. The choice is saved separately from game progress. Device performance and installation still need testing on physical Android and iOS phones; browser emulation is not a hardware benchmark.
+
 Double-click **Start-Explorer.cmd**, keep the terminal open, and visit **http://localhost:4173** in Chrome or Edge. If the server is already running, refresh the game with **Ctrl+F5** to load this update.
 
 Alternatively:

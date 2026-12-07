@@ -74,7 +74,7 @@ Implement, validate, commit, and push each phase to main separately:
 | FEAT-009 | Mobile touch gameplay | Done | Multi-touch dive/boost, cancellation, pause cleanup, tap/drag tests and portrait layout pass. |
 | FEAT-010 | Installable offline PWA | Done | Exact PNG icons; versioned full precache; offline/update/save-retention smoke passes. |
 | FEAT-011 | Fullscreen and viewport recovery | Done | Enter/exit/fallback, orientation-size changes, real WebGL loss/restore tests pass. |
-| FEAT-012 | Graphics quality and final validation | Planned | Auto/low/high quality; hosted/mobile checks; physical-device limitations recorded. |
+| FEAT-012 | Graphics quality and final validation | Done | Auto/low/high quality; 16 tests and all five browser suites pass. Final remote verification follows publication. Physical Android/iOS checks remain manual. |
 
 Baseline: all 14 tests and headless Edge desktop smoke passed on 2026-12-06.
 Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRATION.md.

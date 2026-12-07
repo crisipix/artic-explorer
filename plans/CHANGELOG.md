@@ -1,5 +1,10 @@
 # Running changelog
 
+## 2026-12-06 — Phase 5 validated; Phase 4 published
+
+Phase 4 pushed as `06a9ef5`; [Pages run 47748928169](https://github.com/crisipix/artic-explorer/actions/runs/47748928169) succeeded.
+FEAT-012 adds saved graphics preferences and bounded adaptive resolution. A clean lockfile install, syntax checks, 16 tests, build, and all five browser suites pass before publication. Physical-device testing remains manual.
+
 ## 2026-12-06 — Phase 4 validated; Phase 3 published
 
 Phase 3 pushed as `47246c7`; [Pages run 47748483323](https://github.com/crisipix/artic-explorer/actions/runs/47748483323) succeeded.

@@ -8,11 +8,11 @@ Save keys: polar-drift-progress and polar-drift-notes. Hosted and localhost save
 
 | Phase | Feature | Acceptance |
 | --- | --- | --- |
-| 1 | FEAT-008 | Vite bundle, repository paths, Actions build/deploy |
-| 2 | FEAT-009 | Multi-touch steering/movement, tap fish, mobile HUD |
-| 3 | FEAT-010 | Install icons, manifest, offline shell and save retention |
-| 4 | FEAT-011 | Fullscreen, viewport/orientation, context recovery |
-| 5 | FEAT-012 | Quality controls, final hosted/mobile validation |
+| 1 | [FEAT-008](features/008-mobile-phase-1.md) | Done: Vite bundle, repository paths, Actions build/deploy |
+| 2 | [FEAT-009](features/009-mobile-phase-2.md) | Done: multi-touch steering/movement, tap fish, mobile HUD |
+| 3 | [FEAT-010](features/010-mobile-phase-3.md) | Done: install icons, manifest, offline shell and save retention |
+| 4 | [FEAT-011](features/011-mobile-phase-4.md) | Done: fullscreen, viewport/orientation, context recovery |
+| 5 | [FEAT-012](features/012-mobile-phase-5.md) | Locally validated: quality controls; final hosted verification follows push |
 
 Each phase: syntax checks, npm test, desktop browser smoke, production build and relevant added browser checks; commit and push main after passing. Physical Android/iOS testing must be recorded separately from emulation.
 
