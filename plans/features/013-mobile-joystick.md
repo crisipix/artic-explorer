@@ -1,6 +1,6 @@
 # FEAT-013: Mobile movement joystick
 
-Status: Implemented and validated for publication.
+Status: Completed and published as `dda4474`. [Pages run 47751018939](https://github.com/crisipix/artic-explorer/actions/runs/47751018939) succeeded. Live github.io joystick/mobile and hosted offline-save tests passed.
 
 Reference reviewed: Space Explorer uses a 132px circular pad, 48px mint knob and 42px maximum travel, anchored at the lower left. Arctic Explorer adopts that visual treatment and captured radial input, with a small center dead zone and analog swim speed. Ocean aiming and right-side Boost/Climb remain independent.
 

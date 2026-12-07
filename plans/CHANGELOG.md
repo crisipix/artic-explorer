@@ -3,7 +3,7 @@
 ## 2026-12-06 — Phase 5 published and live verified; joystick requested
 
 Phase 5 pushed as `6b1c9d2`; [Pages run 47749660063](https://github.com/crisipix/artic-explorer/actions/runs/47749660063) succeeded. Live github.io browser verification passed for rendering, pole switching, graphics preference/resolution, manifest and offline saved-progress reload.
-FEAT-013 was logged before replacing the four mobile movement buttons with the requested Space Explorer-style joystick.
+FEAT-013 was logged before implementation, then published as `dda4474`: Space Explorer-style analog joystick replaces the four mobile movement buttons. [Pages run 47751018939](https://github.com/crisipix/artic-explorer/actions/runs/47751018939) succeeded. All 18 regression tests and five browser suites pass. Live github.io mobile joystick and hosted offline/save checks also pass. Physical Android/iOS installation and hardware performance remain manual checks.
 
 ## 2026-12-06 — Phase 5 validated; Phase 4 published
 
