@@ -71,7 +71,7 @@ Implement, validate, commit, and push each phase to main separately:
 | ID | Request | Status | Acceptance |
 | --- | --- | --- | --- |
 | FEAT-008 | Build and GitHub Pages | Done | Production build, 14 tests, desktop and built-path smoke pass. |
-| FEAT-009 | Mobile touch gameplay | Planned | Captured independent pointers, tap-only fish collection, safe-area layout. |
+| FEAT-009 | Mobile touch gameplay | Done | Multi-touch dive/boost, cancellation, pause cleanup, tap/drag tests and portrait layout pass. |
 | FEAT-010 | Installable offline PWA | Planned | Relative manifest/icons, versioned shell cache, preserve saves. |
 | FEAT-011 | Fullscreen and viewport recovery | Planned | Fullscreen fallback, viewport resizing, WebGL recovery. |
 | FEAT-012 | Graphics quality and final validation | Planned | Auto/low/high quality; hosted/mobile checks; physical-device limitations recorded. |

@@ -34,7 +34,7 @@ Node.js 20 or newer and WebGL 2 hardware acceleration are required. After instal
 - **Space** jumps on ice or climbs a nearby iceberg when at the surface. Walk off ice to enter the water.
 - **P** / top buttons switch poles. **R** returns to safe starting ice. **Esc** pauses.
 - Mouse wheel adjusts camera distance. Arrow keys are an alternative for turning and adjusting swim pitch.
-- Touch: move a finger over the ocean to steer, use Forward and Boost controls, and tap fish.
+- Touch: hold Forward with one thumb and touch the open ocean with another to aim (upper screen rises, lower screen dives). Hold Boost to escape; use Left/Back/Right and Climb as needed. Short taps eat nearby fish; steering drags do not. Landscape gives more room, and portrait remains playable.
 
 ## Fish, levels, and survival
 

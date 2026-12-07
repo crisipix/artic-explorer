@@ -1,0 +1,46 @@
+#rotateHint{display:none}
+#overlay{z-index:10;overflow:auto;padding:max(16px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))}
+#overlay section{margin:auto}
+button{min-height:44px}
+@media(pointer:coarse){
+  header{top:max(8px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right));gap:6px}
+  .brand{display:none}
+  nav button,#menuButton{padding:8px;font-size:12px}
+  #touch{bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));justify-content:space-between;align-items:end;pointer-events:none;flex-wrap:nowrap}
+  #touch button{pointer-events:auto;user-select:none;min-width:52px;min-height:48px;padding:10px;font-size:12px}
+  #touch button.held{background:#d5f6ef;color:#103d46}
+  .move-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+  .move-pad button:first-child{grid-column:2}
+  .move-pad button:nth-child(2){grid-column:1}
+  .action-pad{display:grid;gap:5px}
+  #location{top:70px;left:max(18px,env(safe-area-inset-left));padding:6px;max-width:220px;margin:0;pointer-events:none}
+  #location .eyebrow,#regionInfo{display:none}
+  #location h1{font-size:20px;margin:0 0 5px}
+  .readings{margin-top:0;gap:8px;flex-direction:row;font-size:10px}
+  #journal{right:max(12px,env(safe-area-inset-right));top:70px;width:105px;padding:6px;max-height:160px;pointer-events:none}
+  #journal .eyebrow,#journal h2,#journal small,#journal p,#entries{display:none}
+  #survival{left:max(18px,env(safe-area-inset-left));top:140px;width:190px;font-size:11px;padding:8px;gap:3px;pointer-events:none}
+  #survival strong{font-size:13px}
+  footer{left:auto;right:max(12px,env(safe-area-inset-right));bottom:calc(125px + env(safe-area-inset-bottom))}
+  footer>span{padding:4px;gap:4px;flex-direction:column}
+  footer button{font-size:10px;padding:6px}
+  #aim{display:none}
+  #toast{bottom:130px;font-size:12px;padding:8px 14px;z-index:5}
+  #overlay h2{font-size:36px;margin:12px 0}
+  #overlay p{font-size:13px}
+  .instructions{margin:10px auto}
+  #start{margin:12px auto}
+}
+@media(pointer:coarse) and (orientation:portrait){
+  #location{max-width:calc(100vw - 135px)}
+  #rotateHint{display:block;position:fixed;bottom:120px;left:12px;max-width:210px;font-size:11px;pointer-events:none}
+}
+@media(pointer:coarse) and (max-height:500px){
+  #survival{top:121px;width:210px;gap:2px;padding:5px}
+  #survival progress,#nextLevel{display:none}
+  #journal{width:85px}
+  footer{right:calc(90px + env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}
+  footer>span{flex-direction:row}
+  #overlay section>p,#overlay section>small{display:none}
+  #overlay h2{font-size:26px}
+}
