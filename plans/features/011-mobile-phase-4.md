@@ -1,6 +1,6 @@
 # FEAT-011: Fullscreen and viewport recovery
 
-Status: Implemented and validated for phase publication.
+Status: Completed and published as `06a9ef5`; Pages run 47748928169 succeeded.
 
 Request: fullscreen with optional landscape lock, dynamic viewport sizing, orientation/fullscreen/visual-viewport resize handling, overscroll prevention, and WebGL loss/recovery.
 

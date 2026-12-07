@@ -1,6 +1,6 @@
 # FEAT-008: Build and GitHub Pages
 
-Status: Implemented and locally validated; ready for phase publication.
+Status: Completed and published as `01d8b5d`; Pages run 47746846584 succeeded.
 
 Request: bundle the game under /artic-explorer/ and deploy main through GitHub Actions. Preserve the local launcher and desktop gameplay.
 

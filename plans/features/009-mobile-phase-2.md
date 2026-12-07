@@ -1,6 +1,6 @@
 # FEAT-009: Mobile touch gameplay
 
-Status: Implemented and validated for phase publication.
+Status: Completed and published as `b5fc3e9`; Pages run 47747972363 succeeded. FEAT-013 subsequently replaces the four movement buttons with a joystick.
 
 Request: mobile movement, steering, boost, climb and tap-to-eat without changing desktop controls.
 

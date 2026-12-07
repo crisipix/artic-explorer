@@ -4,7 +4,7 @@ Last updated: 2026-12-06
 
 ## Current state
 
-Arctic Explorer is a local browser game where a penguin explores procedural Antarctic and Arctic oceans.
+Arctic Explorer is a local and GitHub Pages browser game where a penguin explores procedural Antarctic and Arctic oceans. The hosted build supports mobile touch controls, installation and offline reload.
 
 Completed:
 
@@ -23,10 +23,14 @@ Completed:
 - Local map, field notes, touch controls, pause screen, and synthesized ambient sound.
 - Local launcher and loopback server.
 - Regression tests and Edge browser smoke tests.
+- GitHub Actions production build and Pages deployment at https://crisipix.github.io/artic-explorer/.
+- Multi-touch controls, safe-area layout, installable PWA and versioned offline caching.
+- Fullscreen, viewport/orientation handling, graphics context recovery and saved Auto/Low/High quality settings.
 
 ## Verification
 
 - `npm test` passes.
+- `npm run check`, `npm run build` and all five suites in `npm run test:browser` pass; see [mobile validation](MOBILE-VALIDATION.md) for coverage and physical-device checks still required.
 - `node browser-smoke.mjs` passes in headless Edge.
 - Browser smoke coverage includes mouse depth control, real fish clicks, level-up, predator rescue, hoop traversal, wreck discovery, pole switching, persistence, pause, and responsive layout.
 
@@ -61,8 +65,6 @@ Use this log for small requests. Add a row before implementation, then move it t
 | FEAT-006 | Improve wreck interiors and underwater lighting | Planned | Keep scope to a focused visual pass. |
 | FEAT-007 | Add fish species, crabs, ring completion resets, and iceberg fish prizes | Done | Anchovies, salmon, lanternfish, bottom crabs, repeatable ring sets, and saved iceberg prizes. |
 
-### Request template
-
 ## Mobile rollout requested 2026-12-06
 
 Preserve desktop gameplay and save keys `polar-drift-progress` and `polar-drift-notes`.
@@ -74,10 +76,13 @@ Implement, validate, commit, and push each phase to main separately:
 | FEAT-009 | Mobile touch gameplay | Done | Multi-touch dive/boost, cancellation, pause cleanup, tap/drag tests and portrait layout pass. |
 | FEAT-010 | Installable offline PWA | Done | Exact PNG icons; versioned full precache; offline/update/save-retention smoke passes. |
 | FEAT-011 | Fullscreen and viewport recovery | Done | Enter/exit/fallback, orientation-size changes, real WebGL loss/restore tests pass. |
-| FEAT-012 | Graphics quality and final validation | Done | Auto/low/high quality; 16 tests and all five browser suites pass. Final remote verification follows publication. Physical Android/iOS checks remain manual. |
+| FEAT-012 | Graphics quality and final validation | Done | Auto/low/high quality; all five browser suites and live Pages offline-save verification pass. Physical Android/iOS checks remain manual. |
+| FEAT-013 | Replace mobile movement buttons with a Space Explorer-style joystick | Done | Analog directions/dead zone/diagonals, multi-touch, release/cancel/pause/home/blur cleanup tested; 18 regression tests and all five browser suites pass. |
 
 Baseline: all 14 tests and headless Edge desktop smoke passed on 2026-12-06.
 Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRATION.md.
+
+### Request template
 
 Copy this block for each new small request:
 

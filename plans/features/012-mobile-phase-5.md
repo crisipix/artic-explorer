@@ -1,6 +1,6 @@
 # FEAT-012: Graphics quality and final hosted validation
 
-Status: Implemented and locally validated; final hosted verification follows publication.
+Status: Completed and published as `6b1c9d2`. Pages run 47749660063 succeeded; live graphics settings, manifest and offline saved-progress reload passed.
 
 Request: auto/low/high graphics controls after desktop and mobile smoke checks, with real-device measurements distinguished from emulation.
 

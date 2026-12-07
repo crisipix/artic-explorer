@@ -1,4 +1,5 @@
 #rotateHint{display:none}
+.mobile-instructions{display:none}
 html,body{width:100%;height:100%;height:100dvh;overscroll-behavior:none}
 #world{width:var(--view-width,100vw)!important;height:var(--view-height,100dvh)!important}
 #overlay{height:var(--view-height,100dvh)}
@@ -9,15 +10,18 @@ html,body{width:100%;height:100%;height:100dvh;overscroll-behavior:none}
 #overlay section{margin:auto}
 button{min-height:44px}
 @media(pointer:coarse){
+  .mobile-instructions{display:block;color:#d5f6ef}
   header{top:max(8px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));right:max(10px,env(safe-area-inset-right));gap:6px}
   .brand{display:none}
   nav button,#menuButton{padding:8px;font-size:12px}
   #touch{bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));justify-content:space-between;align-items:end;pointer-events:none;flex-wrap:nowrap}
   #touch button{pointer-events:auto;user-select:none;min-width:52px;min-height:48px;padding:10px;font-size:12px}
   #touch button.held{background:#d5f6ef;color:#103d46}
-  .move-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
-  .move-pad button:first-child{grid-column:2}
-  .move-pad button:nth-child(2){grid-column:1}
+  #swimJoystick{position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 132px;width:132px;height:132px;border:1px solid #9ff5dc66;border-radius:50%;background:#07142199;pointer-events:auto;touch-action:none;user-select:none}
+  #swimJoystick:before{content:'';position:absolute;width:72px;height:72px;border:1px solid #9ff5dc55;border-radius:50%;pointer-events:none}
+  #swimJoystick span{width:48px;height:48px;border-radius:50%;background:#9ff5dccc;box-shadow:0 0 18px #9ff5dc88;pointer-events:none}
+  #swimJoystick.active{border-color:#9ff5dc;background:#103c4cbb}
+  #swimJoystick small{position:absolute;bottom:8px;font-size:9px;letter-spacing:.14em;pointer-events:none}
   .action-pad{display:grid;gap:5px}
   #location{top:70px;left:max(18px,env(safe-area-inset-left));padding:6px;max-width:220px;margin:0;pointer-events:none}
   #location .eyebrow,#regionInfo{display:none}
@@ -39,7 +43,7 @@ button{min-height:44px}
 }
 @media(pointer:coarse) and (orientation:portrait){
   #location{max-width:calc(100vw - 135px)}
-  #rotateHint{display:block;position:fixed;bottom:120px;left:12px;max-width:210px;font-size:11px;pointer-events:none}
+  #rotateHint{display:block;position:fixed;bottom:150px;left:12px;max-width:210px;font-size:11px;pointer-events:none}
 }
 @media(pointer:coarse) and (max-height:500px){
   #survival{top:121px;width:210px;gap:2px;padding:5px}

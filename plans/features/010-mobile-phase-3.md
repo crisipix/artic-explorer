@@ -1,6 +1,6 @@
 # FEAT-010: Installable offline PWA
 
-Status: Implemented and validated for phase publication.
+Status: Completed and published as `47246c7`; Pages run 47748483323 succeeded.
 
 Request: installable app with relative manifest/icon/worker paths, reliable offline reload after first online load, and unchanged saved progress.
 
