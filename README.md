@@ -4,6 +4,15 @@ A local 3D penguin exploration game in `C:\local\artic-explorer`. The original `
 
 ## Start or update
 
+Play the hosted build at **https://crisipix.github.io/artic-explorer/** once the Pages workflow deploys.
+Every push to `main` runs the build and regression tests and deploys through GitHub Actions.
+In repository Settings > Pages, select **GitHub Actions** as the source; leave custom domain empty.
+Local and hosted saves are separate because browser storage belongs to each site origin.
+
+Production: `npm ci`, `npm run check`, `npm test`, `npm run build`.
+Preview the repository path with `npm run preview` at http://127.0.0.1:4176/artic-explorer/.
+Run `node hosted-smoke.mjs` to check the production bundle. The [mobile rollout](plans/MOBILE-ROADMAP.md) tracks the phased migration.
+
 Double-click **Start-Explorer.cmd**, keep the terminal open, and visit **http://localhost:4173** in Chrome or Edge. If the server is already running, refresh the game with **Ctrl+F5** to load this update.
 
 Alternatively:

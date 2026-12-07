@@ -1,0 +1,21 @@
+# Mobile and Pages rollout
+
+Source: Space Explorer MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRATION.md, read 2026-12-06.
+
+Target: C:/local/artic-explorer; package artic-explorer; crisipix/artic-explorer; https://crisipix.github.io/artic-explorer/.
+Entry: index.html. Local start: npm start (port 4173). Build: npm run build.
+Save keys: polar-drift-progress and polar-drift-notes. Hosted and localhost saves belong to separate browser origins; no automatic transfer.
+
+| Phase | Feature | Acceptance |
+| --- | --- | --- |
+| 1 | FEAT-008 | Vite bundle, repository paths, Actions build/deploy |
+| 2 | FEAT-009 | Multi-touch steering/movement, tap fish, mobile HUD |
+| 3 | FEAT-010 | Install icons, manifest, offline shell and save retention |
+| 4 | FEAT-011 | Fullscreen, viewport/orientation, context recovery |
+| 5 | FEAT-012 | Quality controls, final hosted/mobile validation |
+
+Each phase: syntax checks, npm test, desktop browser smoke, production build and relevant added browser checks; commit and push main after passing. Physical Android/iOS testing must be recorded separately from emulation.
+
+Baseline: 14 tests and headless Edge desktop smoke passed on 2026-12-06. Existing node server and launcher remain available. Three.js local module imports are bundled without changing local serving.
+
+GitHub prerequisite: Settings > Pages > Source = GitHub Actions. No custom domain needed.

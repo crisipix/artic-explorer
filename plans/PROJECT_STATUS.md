@@ -63,6 +63,22 @@ Use this log for small requests. Add a row before implementation, then move it t
 
 ### Request template
 
+## Mobile rollout requested 2026-12-06
+
+Preserve desktop gameplay and save keys `polar-drift-progress` and `polar-drift-notes`.
+Implement, validate, commit, and push each phase to main separately:
+
+| ID | Request | Status | Acceptance |
+| --- | --- | --- | --- |
+| FEAT-008 | Build and GitHub Pages | Done | Production build, 14 tests, desktop and built-path smoke pass. |
+| FEAT-009 | Mobile touch gameplay | Planned | Captured independent pointers, tap-only fish collection, safe-area layout. |
+| FEAT-010 | Installable offline PWA | Planned | Relative manifest/icons, versioned shell cache, preserve saves. |
+| FEAT-011 | Fullscreen and viewport recovery | Planned | Fullscreen fallback, viewport resizing, WebGL recovery. |
+| FEAT-012 | Graphics quality and final validation | Planned | Auto/low/high quality; hosted/mobile checks; physical-device limitations recorded. |
+
+Baseline: all 14 tests and headless Edge desktop smoke passed on 2026-12-06.
+Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRATION.md.
+
 Copy this block for each new small request:
 
 ```md
