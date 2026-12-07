@@ -1,5 +1,10 @@
 # Running changelog
 
+## 2026-12-06 — Phase 4 validated; Phase 3 published
+
+Phase 3 pushed as `47246c7`; [Pages run 47748483323](https://github.com/crisipix/artic-explorer/actions/runs/47748483323) succeeded.
+FEAT-011 adds fullscreen/fallback, dynamic viewport sizing and graphics recovery. Desktop, mobile, offline, fullscreen and actual context-loss tests pass before publication.
+
 ## 2026-12-06 — Phase 3 validated; Phase 2 published
 
 Phase 2 pushed as `b5fc3e9`; [Pages run 47747972363](https://github.com/crisipix/artic-explorer/actions/runs/47747972363) succeeded.

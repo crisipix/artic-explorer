@@ -73,7 +73,7 @@ Implement, validate, commit, and push each phase to main separately:
 | FEAT-008 | Build and GitHub Pages | Done | Production build, 14 tests, desktop and built-path smoke pass. |
 | FEAT-009 | Mobile touch gameplay | Done | Multi-touch dive/boost, cancellation, pause cleanup, tap/drag tests and portrait layout pass. |
 | FEAT-010 | Installable offline PWA | Done | Exact PNG icons; versioned full precache; offline/update/save-retention smoke passes. |
-| FEAT-011 | Fullscreen and viewport recovery | Planned | Fullscreen fallback, viewport resizing, WebGL recovery. |
+| FEAT-011 | Fullscreen and viewport recovery | Done | Enter/exit/fallback, orientation-size changes, real WebGL loss/restore tests pass. |
 | FEAT-012 | Graphics quality and final validation | Planned | Auto/low/high quality; hosted/mobile checks; physical-device limitations recorded. |
 
 Baseline: all 14 tests and headless Edge desktop smoke passed on 2026-12-06.

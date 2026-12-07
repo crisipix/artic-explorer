@@ -1,4 +1,7 @@
 #rotateHint{display:none}
+html,body{width:100%;height:100%;height:100dvh;overscroll-behavior:none}
+#world{width:var(--view-width,100vw)!important;height:var(--view-height,100dvh)!important}
+#overlay{height:var(--view-height,100dvh)}
 #installInfo{display:grid;gap:5px;margin-top:12px}
 #overlay{z-index:10;overflow:auto;padding:max(16px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))}
 #overlay section{margin:auto}

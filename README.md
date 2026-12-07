@@ -17,6 +17,8 @@ To install on a phone, open the hosted link and use the browser's Install/Add to
 
 Additional checks: `node mobile-smoke.mjs` tests real emulated touch input; `node pwa-smoke.mjs` tests offline reload and worker updates with saved progress.
 
+Use **Fullscreen** during play to fill the display; supported browsers also attempt landscape orientation. Use **Exit fullscreen** to return. When fullscreen is unavailable, normal play still works. A graphics interruption pauses play; after recovery choose Continue exploring. `node viewport-smoke.mjs` checks fullscreen, resizing and actual WebGL context recovery.
+
 Double-click **Start-Explorer.cmd**, keep the terminal open, and visit **http://localhost:4173** in Chrome or Edge. If the server is already running, refresh the game with **Ctrl+F5** to load this update.
 
 Alternatively:
