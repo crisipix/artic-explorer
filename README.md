@@ -13,6 +13,10 @@ Production: `npm ci`, `npm run check`, `npm test`, `npm run build`.
 Preview the repository path with `npm run preview` at http://127.0.0.1:4176/artic-explorer/.
 Run `node hosted-smoke.mjs` to check the production bundle. The [mobile rollout](plans/MOBILE-ROADMAP.md) tracks the phased migration.
 
+To install on a phone, open the hosted link and use the browser's Install/Add to Home Screen menu. On iPhone, use Safari's Share > Add to Home Screen. After the help screen says **Ready for offline play**, the game can reload offline. Updates replace only this game's downloaded files and preserve saves. Installation UI and fullscreen behavior depend on the browser. Clearing site data removes offline files and saves.
+
+Additional checks: `node mobile-smoke.mjs` tests real emulated touch input; `node pwa-smoke.mjs` tests offline reload and worker updates with saved progress.
+
 Double-click **Start-Explorer.cmd**, keep the terminal open, and visit **http://localhost:4173** in Chrome or Edge. If the server is already running, refresh the game with **Ctrl+F5** to load this update.
 
 Alternatively:

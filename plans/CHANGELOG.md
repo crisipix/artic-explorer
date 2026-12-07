@@ -1,5 +1,10 @@
 # Running changelog
 
+## 2026-12-06 — Phase 3 validated; Phase 2 published
+
+Phase 2 pushed as `b5fc3e9`; [Pages run 47747972363](https://github.com/crisipix/artic-explorer/actions/runs/47747972363) succeeded.
+FEAT-010 adds install icons, a relative manifest, offline readiness text and a complete versioned cache. Build, desktop/mobile checks and worker-update/offline/save-retention tests pass before publication.
+
 ## 2026-12-06 — Phase 2 validated
 
 FEAT-009 adds independent captured touch controls and a compact safe-area HUD. Desktop regression and mobile multi-touch smoke pass, including tap-versus-drag fish collection. Phase 2 is ready for its separate push.
