@@ -56,3 +56,7 @@ button{min-height:44px}
   #overlay section>p,#overlay section>small{display:none}
   #overlay h2{font-size:26px}
 }
+@media(pointer:coarse){#hudToggle{padding:8px;font-size:11px}#moreOptions{right:max(12px,env(safe-area-inset-right));bottom:calc(125px + env(safe-area-inset-bottom));font-size:11px;padding:8px 10px}body.compact-hud #survival{top:95px;min-width:0;width:auto}body.options-open footer{bottom:calc(125px + env(safe-area-inset-bottom))}}
+@media(pointer:coarse){body.options-open #moreOptions{bottom:calc(125px + env(safe-area-inset-bottom) + 58px)}}
+@media(pointer:coarse){#moreOptions{bottom:calc(190px + env(safe-area-inset-bottom))}body.options-open #moreOptions{bottom:calc(190px + env(safe-area-inset-bottom))}}
+@media(pointer:coarse){#moreOptions{top:58px;bottom:auto}body.options-open #moreOptions{top:58px;bottom:auto}}

@@ -8,7 +8,7 @@ try{
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto('http://127.0.0.1:4176/artic-explorer/?test');
   await page.waitForFunction(()=>window.explorer?.getState().drawCalls>0);
-  await page.click('#start');await page.click('#fullscreen');
+  await page.click('#start');await page.click('#moreOptions');await page.click('#fullscreen');
   await page.waitForFunction(()=>!!document.fullscreenElement&&document.getElementById('fullscreen').getAttribute('aria-pressed')==='true');
   assert.equal(await page.locator('#fullscreen').getAttribute('aria-pressed'),'true');
   await page.evaluate(()=>document.exitFullscreen());

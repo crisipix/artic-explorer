@@ -17,7 +17,7 @@ To install on a phone, open the hosted link and use the browser's Install/Add to
 
 Additional checks: `node mobile-smoke.mjs` tests real emulated touch input; `node pwa-smoke.mjs` tests offline reload and worker updates with saved progress.
 
-Use **Fullscreen** during play to fill the display; supported browsers also attempt landscape orientation. Use **Exit fullscreen** to return. When fullscreen is unavailable, normal play still works. A graphics interruption pauses play; after recovery choose Continue exploring. `node viewport-smoke.mjs` checks fullscreen, resizing and actual WebGL context recovery.
+Use **Compact HUD** during play to hide the expedition and field-note panels while keeping health visible. Choose **More options** to reveal the bottom home, sound, and fullscreen controls. Use **Fullscreen** during play to fill the display; supported browsers also attempt landscape orientation. Use **Exit fullscreen** to return. When fullscreen is unavailable, normal play still works. A graphics interruption pauses play; after recovery choose Continue exploring. `node viewport-smoke.mjs` checks fullscreen, resizing and actual WebGL context recovery.
 
 In **Pause / help**, choose **Graphics: Auto, Low, or High**. Auto adjusts rendering resolution when sustained frame timing changes; Low favors smoother play and High favors sharpness. The choice is saved separately from game progress. Device performance and installation still need testing on physical Android and iOS phones; browser emulation is not a hardware benchmark.
 

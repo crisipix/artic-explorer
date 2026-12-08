@@ -93,6 +93,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-015 | Auto turbo at the mobile joystick edge | Done | Outer-edge pushes in every direction activate turbo with a visible Boost highlight; easing inward or releasing disables it. Desktop controls and the visible Boost button remain unchanged. |
 | FEAT-016 | Add mountains, iceberg layers, clouds and sun detail | Done | Distant low-poly polar mountains, non-colliding iceberg strata, drifting cloud groups, and a layered sun halo. Low graphics trims decorative density; collision, controls, saves, build, and browser checks pass. |
 | FEAT-017 | Build and enter a fish-earned igloo with mobile fishing | Done | Fish milestones at 10, 20, and 30 points unlock the shelter, bed/shelf, and warm lights/comforts. The igloo is enterable at starting ice, saves migrate safely, and the mobile Fish action collects the nearest reachable fish without interrupting joystick steering. 20 regression tests and all five browser suites pass. |
+| FEAT-018 | Add compact HUD and expandable bottom options | Done | Compact HUD hides expedition and field-note panels plus tracker detail while keeping health visible. More options reveals or hides the bottom action row, including fullscreen, without affecting gameplay, mobile controls, or saves. 20 regression tests and all five browser suites pass. |
 
 Copy this block for each new small request:
 

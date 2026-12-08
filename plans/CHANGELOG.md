@@ -8,6 +8,10 @@ Added seeded polar mountain silhouettes beyond the play boundary, blue iceberg s
 
 Added fish-earned igloo construction at 10, 20, and 30 fish points, an enterable furnished interior with bed, shelf, warm lamps, and comforts, plus a mobile Fish action for the nearest reachable fish. Existing saves migrate safely; 20 regression tests and all five browser suites pass.
 
+## 2026-12-07 — FEAT-018 compact HUD requested
+
+Added Compact HUD to hide expedition, field-note, and tracker detail while keeping health visible. More options now reveals the bottom sound, home, and fullscreen controls on demand; desktop and mobile smoke coverage passes.
+
 ## 2026-12-07 — FEAT-015 mobile auto turbo validated
 
 The mobile joystick now activates turbo at its outer edge in any direction, with a gold Boost highlight while active. Inward movement and release clear it. 19 regression tests and all five browser suites pass; publication follows this validation.
