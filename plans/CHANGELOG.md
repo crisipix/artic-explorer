@@ -4,6 +4,10 @@
 
 Added seeded polar mountain silhouettes beyond the play boundary, blue iceberg strata, drifting cloud groups, and a warm layered sun halo. Low graphics trims decorative density; all regression, build, and browser suites pass.
 
+## 2026-12-07 — FEAT-017 igloo and mobile fishing requested
+
+Added fish-earned igloo construction at 10, 20, and 30 fish points, an enterable furnished interior with bed, shelf, warm lamps, and comforts, plus a mobile Fish action for the nearest reachable fish. Existing saves migrate safely; 20 regression tests and all five browser suites pass.
+
 ## 2026-12-07 — FEAT-015 mobile auto turbo validated
 
 The mobile joystick now activates turbo at its outer edge in any direction, with a gold Boost highlight while active. Inward movement and release clear it. 19 regression tests and all five browser suites pass; publication follows this validation.

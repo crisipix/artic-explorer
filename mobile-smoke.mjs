@@ -77,8 +77,11 @@ try {
   fish=await page.evaluate(()=>explorer.test.fishScreen());
   await page.touchscreen.tap(fish.x,fish.y);
   assert.equal((await state()).progress.fish,10,'stationary tap eats');
+  await page.evaluate(()=>{explorer.test.setFishCount(9);explorer.test.placeFish();});
+  await page.tap('#fishAction');
+  assert.equal((await state()).progress.fish,10,'mobile fish action eats nearest reachable fish');
   await page.setViewportSize({width:390,height:844});
-  for(const selector of ['#menuButton','#swimJoystick','[data-key="ShiftLeft"]','#north']){
+  for(const selector of ['#menuButton','#swimJoystick','#fishAction','[data-key="ShiftLeft"]','#north']){
     const r=await page.locator(selector).boundingBox();assert.ok(r.x>=0&&r.y>=0&&r.x+r.width<=391&&r.y+r.height<=845,selector+' fits portrait');
   }
   await page.screenshot({path:'preview-mobile-touch.png'});

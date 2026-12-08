@@ -5,7 +5,7 @@ export function joystickVector(dx,dy,radius=42,deadZone=.12){
   return {strafe:length?dx/length*strength:0,forward:length?-dy/length*strength:0,knobX:length?dx/length*travel:0,knobY:length?dy/length*travel:0};
 }
 export function joystickTurbo(forward,strafe,threshold=.92){return Math.hypot(forward,strafe)>=threshold;}
-export function installPointerControls({canvas, joystick, buttons, pointer, paused, catchFish, swim}) {
+export function installPointerControls({canvas, joystick, buttons, actions=[], pointer, paused, catchFish, swim, fish}) {
   const held = new Map();
   let aim = null, mouseSwim = null;
   let stick=null,axes={forward:0,strafe:0};
@@ -87,6 +87,7 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
     };
     for(const event of ['pointerup','pointercancel','lostpointercapture']) button.addEventListener(event,up);
   }
+  for(const action of actions) action.addEventListener('pointerdown',e=>{e.preventDefault();if(!paused())fish?.();});
   const input={
     get forward(){return axes.forward;},
     get strafe(){return axes.strafe;},

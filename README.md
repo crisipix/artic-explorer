@@ -42,7 +42,7 @@ Node.js 20 or newer and WebGL 2 hardware acceleration are required. After instal
 - **Space** jumps on ice or climbs a nearby iceberg when at the surface. Walk off ice to enter the water.
 - **P** / top buttons switch poles. **R** returns to safe starting ice. **Esc** pauses.
 - Mouse wheel adjusts camera distance. Arrow keys are an alternative for turning and adjusting swim pitch.
-- Touch: drag the lower-left joystick up/down for forward/backward and left/right to strafe. Push it to the outer edge in any direction to auto-activate turbo; ease inward or release to stop turbo. Touch the open ocean with another finger to aim (upper screen rises, lower screen dives). The Boost button remains available. Use Climb at the surface. Short taps eat nearby fish; steering drags do not. Landscape gives more room, and portrait remains playable.
+- Touch: drag the lower-left joystick up/down for forward/backward and left/right to strafe. Push it to the outer edge in any direction to auto-activate turbo; ease inward or release to stop turbo. Touch the open ocean with another finger to aim (upper screen rises, lower screen dives). The Boost button remains available. Use Fish to eat the nearest reachable fish while steering, or tap a fish directly. Use Climb at the surface. Steering drags do not eat fish. Landscape gives more room, and portrait remains playable.
 
 ## Fish, levels, and survival
 
@@ -50,7 +50,7 @@ The tracker records total fish eaten. Every **10 fish** earns another level. Eat
 
 Polar bears patrol Arctic ice. Seals and killer whales patrol and chase in their habitats. Red dots on the map mark predators; an on-screen warning appears during pursuit. Shift lets you outswim them. Contact costs one health point, followed by four seconds of recovery protection. Losing all health returns you to starting ice with full health and six seconds of protection. Fish totals and levels are retained.
 
-Fish totals, levels, discovery notes, and completed hoops save in this browser's local storage and persist across region switches and reloads. Health and position reset. Clearing browser site data clears your progress.
+At 10, 20, and 30 fish points, another igloo layer is built at the safe starting ice. The first layer creates the shelter, the second adds a bed and shelf, and the third adds warm lights and small penguin comforts. Walk into the igloo to see its furnished interior. Fish totals, igloo layers, levels, discovery notes, and completed hoops save in this browser's local storage and persist across region switches and reloads. Health and position reset. Clearing browser site data clears your progress.
 
 ## Explore
 
@@ -64,7 +64,7 @@ Each polar region contains:
 - Fish schools, seals, and icebergs. Antarctic colonies have penguins; Arctic ice has polar bears and walruses. Your playable penguin is a fictional northern visitor.
 - Icebergs have layered snow, ridges, blue fracture lines, visible horizontal strata, and faceted submerged bases. Distant mountains, drifting clouds, and a warm sun halo frame the surface. Below the surface, rippled sand, pebbles, sponges, sea fans, and moving shafts of polar sunlight add depth. Low graphics reduces decorative detail and light effects for smoother play.
 
-The starting iceberg is safe. Map dots: red = predators, blue = peaceful whales, orange triangle = you; small gold/mint dots = hoops.
+The home ice can grow a three-stage igloo from fish milestones. Enter it from the front opening to find a bed, shelf, warm lamps, and comfort items as they unlock. The starting iceberg is safe. Map dots: red = predators, blue = peaceful whales, orange triangle = you; small gold/mint dots = hoops.
 
 ## Source and checks
 

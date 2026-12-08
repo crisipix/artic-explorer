@@ -15,7 +15,7 @@ button{min-height:44px}
   .brand{display:none}
   nav button,#menuButton{padding:8px;font-size:12px}
   #touch{bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));justify-content:space-between;align-items:end;pointer-events:none;flex-wrap:nowrap}
-  #touch button{pointer-events:auto;user-select:none;min-width:52px;min-height:48px;padding:10px;font-size:12px}
+  #touch button{pointer-events:auto;user-select:none;min-width:52px;min-height:48px;padding:10px;font-size:12px}\n  #fishAction{background:#9be9c6cc;color:#103d46;border-color:#d5f6ef}
   #touch button.held{background:#d5f6ef;color:#103d46}
   #touch button.auto-turbo{background:#ffcf75;color:#173747;border-color:#fff0b8;box-shadow:0 0 18px #ffd36b99}
   #touch button.auto-turbo{background:#ffcf75;color:#173747;border-color:#fff0b8;box-shadow:0 0 18px #ffd36b99}
