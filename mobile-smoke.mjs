@@ -49,6 +49,14 @@ try {
   assert.ok((await move(-42,0)).x<-.5,'left joystick');
   assert.ok((await move(42,0)).x>.5,'right joystick');
   const diagonal=await move(60,-60);assert.ok(diagonal.x>.3&&diagonal.z<-.3,'diagonal capture outside pad');
+  // At the outer edge, forward motion uses the turbo speed; an inward push does not.
+  await page.evaluate(()=>explorer.test.setPlayer({x:60,y:-14,z:15,grounded:false}));
+  await touch('touchStart',[[1,center]]);await touch('touchMove',[[1,{x:center.x,y:center.y-42}]]);await page.waitForTimeout(250);await touch('touchEnd',[]);
+  const turboDistance=Math.abs((await state()).player.z-15);
+  await page.evaluate(()=>explorer.test.setPlayer({x:60,y:-14,z:15,grounded:false}));
+  await touch('touchStart',[[1,center]]);await touch('touchMove',[[1,{x:center.x,y:center.y-21}]]);await page.waitForTimeout(250);await touch('touchEnd',[]);
+  const regularDistance=Math.abs((await state()).player.z-15);
+  assert.ok(turboDistance>regularDistance*1.35,'edge joystick auto-turbo speed');
   assert.equal(await page.locator('#swimJoystick span').evaluate(e=>e.style.transform),'translate(0px, 0px)','release centers knob');
   await touch('touchStart',[[1,forward]]);
   await page.evaluate(()=>document.getElementById('home').click());await touch('touchEnd',[]);

@@ -90,6 +90,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | ID | Request | Status | Acceptance |
 | --- | --- | --- | --- |
 | FEAT-014 | Detailed icebergs, seabed and underwater sunlight | Done | Sculpted ice faces, snow/cracks, rippled ground, clustered seabed detail, animated light shafts and caustics. Collision, fish targeting, controls, mobile and offline checks pass. |
+| FEAT-015 | Auto turbo at the mobile joystick edge | Done | Outer-edge pushes in every direction activate turbo with a visible Boost highlight; easing inward or releasing disables it. Desktop controls and the visible Boost button remain unchanged. |
 
 Copy this block for each new small request:
 

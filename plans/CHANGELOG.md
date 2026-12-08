@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-07 — FEAT-015 mobile auto turbo validated
+
+The mobile joystick now activates turbo at its outer edge in any direction, with a gold Boost highlight while active. Inward movement and release clear it. 19 regression tests and all five browser suites pass; publication follows this validation.
+
+## 2026-12-07 — FEAT-015 mobile turbo request
+
+Logged a request to auto-activate turbo when the mobile movement joystick reaches its outer edge. Implementation and validation are in progress.
+
 ## 2026-12-07 — FEAT-014 environment detail validated
 
 Added faceted, snow-capped ice surfaces with fracture detail; a displaced rippled seabed; instanced pebbles, sponges and sea fans; and animated underwater sunlight/caustic lighting. Existing collision and fish rules remain unchanged. All 18 unit tests and five browser suites pass, including offline, mobile and WebGL recovery checks.

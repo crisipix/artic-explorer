@@ -17,6 +17,8 @@ button{min-height:44px}
   #touch{bottom:max(12px,env(safe-area-inset-bottom));left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));justify-content:space-between;align-items:end;pointer-events:none;flex-wrap:nowrap}
   #touch button{pointer-events:auto;user-select:none;min-width:52px;min-height:48px;padding:10px;font-size:12px}
   #touch button.held{background:#d5f6ef;color:#103d46}
+  #touch button.auto-turbo{background:#ffcf75;color:#173747;border-color:#fff0b8;box-shadow:0 0 18px #ffd36b99}
+  #touch button.auto-turbo{background:#ffcf75;color:#173747;border-color:#fff0b8;box-shadow:0 0 18px #ffd36b99}
   #swimJoystick{position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 132px;width:132px;height:132px;border:1px solid #9ff5dc66;border-radius:50%;background:#07142199;pointer-events:auto;touch-action:none;user-select:none}
   #swimJoystick:before{content:'';position:absolute;width:72px;height:72px;border:1px solid #9ff5dc55;border-radius:50%;pointer-events:none}
   #swimJoystick span{width:48px;height:48px;border-radius:50%;background:#9ff5dccc;box-shadow:0 0 18px #9ff5dc88;pointer-events:none}

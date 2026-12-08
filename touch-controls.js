@@ -4,6 +4,7 @@ export function joystickVector(dx,dy,radius=42,deadZone=.12){
   const strength=Math.max(0,(travel/radius-deadZone)/(1-deadZone));
   return {strafe:length?dx/length*strength:0,forward:length?-dy/length*strength:0,knobX:length?dx/length*travel:0,knobY:length?dy/length*travel:0};
 }
+export function joystickTurbo(forward,strafe,threshold=.92){return Math.hypot(forward,strafe)>=threshold;}
 export function installPointerControls({canvas, joystick, buttons, pointer, paused, catchFish, swim}) {
   const held = new Map();
   let aim = null, mouseSwim = null;
@@ -17,12 +18,16 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
   const capture = (el, id) => { el.setPointerCapture(id); };
   const release = (el, id) => { if (el.hasPointerCapture(id)) el.releasePointerCapture(id); };
   const knob=joystick.querySelector('span');
+  const turboButton=document.querySelector('[data-key="ShiftLeft"]');
+  const turboButton=document.querySelector('[data-key="ShiftLeft"]');
   const help=document.createElement('p');help.className='mobile-instructions';
   help.textContent='Drag the joystick to move. Aim with another finger on the ocean; top rises, bottom dives. Tap fish to eat. Boost to escape; Climb at the surface.';
   document.querySelector('.instructions').append(help);
   const resetStick=()=>{
     const id=stick?.id;stick=null;axes={forward:0,strafe:0};
     knob.style.transform='translate(0px, 0px)';joystick.classList.remove('active');
+    turboButton?.classList.remove('auto-turbo');
+    turboButton?.classList.remove('auto-turbo');
     if(id!==undefined)release(joystick,id);
   };
   const moveStick=e=>{
@@ -30,6 +35,8 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
     e.preventDefault();
     const value=joystickVector(e.clientX-stick.x,e.clientY-stick.y,stick.radius);
     axes={forward:value.forward,strafe:value.strafe};
+    turboButton?.classList.toggle('auto-turbo',joystickTurbo(axes.forward,axes.strafe));
+    turboButton?.classList.toggle('auto-turbo',joystickTurbo(axes.forward,axes.strafe));
     knob.style.transform=`translate(${value.knobX}px, ${value.knobY}px)`;
   };
   joystick.addEventListener('pointerdown',e=>{
@@ -86,6 +93,7 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
   const input={
     get forward(){return axes.forward;},
     get strafe(){return axes.strafe;},
+    get turbo(){return joystickTurbo(axes.forward,axes.strafe);},
     has: key => [...held.values()].some(v=>v.key===key),
     clear() {
       resetStick();
