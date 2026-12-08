@@ -19,14 +19,12 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
   const release = (el, id) => { if (el.hasPointerCapture(id)) el.releasePointerCapture(id); };
   const knob=joystick.querySelector('span');
   const turboButton=document.querySelector('[data-key="ShiftLeft"]');
-  const turboButton=document.querySelector('[data-key="ShiftLeft"]');
   const help=document.createElement('p');help.className='mobile-instructions';
   help.textContent='Drag the joystick to move. Aim with another finger on the ocean; top rises, bottom dives. Tap fish to eat. Boost to escape; Climb at the surface.';
   document.querySelector('.instructions').append(help);
   const resetStick=()=>{
     const id=stick?.id;stick=null;axes={forward:0,strafe:0};
     knob.style.transform='translate(0px, 0px)';joystick.classList.remove('active');
-    turboButton?.classList.remove('auto-turbo');
     turboButton?.classList.remove('auto-turbo');
     if(id!==undefined)release(joystick,id);
   };
@@ -35,7 +33,6 @@ export function installPointerControls({canvas, joystick, buttons, pointer, paus
     e.preventDefault();
     const value=joystickVector(e.clientX-stick.x,e.clientY-stick.y,stick.radius);
     axes={forward:value.forward,strafe:value.strafe};
-    turboButton?.classList.toggle('auto-turbo',joystickTurbo(axes.forward,axes.strafe));
     turboButton?.classList.toggle('auto-turbo',joystickTurbo(axes.forward,axes.strafe));
     knob.style.transform=`translate(${value.knobX}px, ${value.knobY}px)`;
   };

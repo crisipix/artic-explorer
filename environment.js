@@ -70,6 +70,41 @@ export function makeEnvironment(scene,ice,pole){
   for(let n=0;n<fp.count;n++)fp.setY(n,seabedHeight(fp.getX(n),fp.getZ(n)));
   floorGeo.computeVertexNormals();add(floorGeo,sand);
 
+  // Distant mountain silhouettes sit beyond the 105m play boundary and frame the horizon.
+  const mountainMat=mat(pole==='north'?0x416c81:0x52788a,{flatShading:true});
+  const snowMat=mat(0xcce8ed,{flatShading:true});
+  const mountains=[];
+  for(let n=0;n<18;n++){
+    const a=(n/18)*Math.PI*2+.18,dist=145+rand()*70,h=18+rand()*34,r=13+rand()*18;
+    const x=Math.cos(a)*dist,z=Math.sin(a)*dist;
+    const peak=add(new T.ConeGeometry(r,h,7),mountainMat);peak.position.set(x,h/2-1,z);peak.rotation.y=rand()*6.28;mountains.push(peak);
+    const cap=add(new T.ConeGeometry(r*.55,h*.28,7),snowMat);cap.position.set(x,h*.86,z);cap.rotation.y=peak.rotation.y;mountains.push(cap);
+  }
+
+  // Horizontal blue ice strata make the submerged bases read as layered glacial ice.
+  const strataMat=mat(pole==='north'?0x397a91:0x4d91a4,{transparent:true,opacity:.8,flatShading:true});
+  for(const i of ice){
+    for(let n=0;n<4;n++){
+      const depth=1.6+n*1.65, height=.22+.06*(n%2), radius=i.r*(.8-.065*n);
+      const band=add(new T.CylinderGeometry(radius,radius*.93,height,32),strataMat);
+      band.position.set(i.x,-depth,i.z);
+    }
+  }
+
+  // Sparse low-poly cloud puffs stay above the horizon and drift slowly.
+  const cloudMat=new T.MeshLambertMaterial({color:0xf2fbfa,transparent:true,opacity:.6,depthWrite:false});ownMaterials.add(cloudMat);
+  const clouds=[],cloudGeometry=new Set();
+  for(let n=0;n<9;n++){
+    const cloud=new T.Group();const a=rand()*Math.PI*2,dist=55+rand()*120;
+    cloud.position.set(Math.cos(a)*dist,42+rand()*24,Math.sin(a)*dist);cloud.scale.setScalar(.8+rand()*.9);
+    for(let k=0;k<4;k++){const geometry=new T.SphereGeometry(4+rand()*4,8,5);cloudGeometry.add(geometry);const puff=new T.Mesh(geometry,cloudMat);puff.position.set((k-1.5)*4+rand()*2,rand()*2,rand()*2);puff.scale.y=.5+rand()*.35;cloud.add(puff);}
+    group.add(cloud);clouds.push({cloud,speed:.35+rand()*.35,phase:rand()*6.28});
+  }
+
+  // A warm halo around the sun makes the surface sky readable before diving.
+  const sunGlowMat=new T.MeshBasicMaterial({color:0xffe8ad,transparent:true,opacity:.11,depthWrite:false,blending:T.AdditiveBlending});ownMaterials.add(sunGlowMat);
+  const sunGlow=new T.Mesh(new T.SphereGeometry(18,20,12),sunGlowMat);sunGlow.position.set(-160,95,-260);group.add(sunGlow);
+
   const snow=mat(0xe6f6f6),frost=mat(0x8dc6d6),crackPositions=[];
   for(const i of ice){
     const cap=add(new T.CircleGeometry(i.r-.1,64),snow);cap.rotation.x=-Math.PI/2;cap.position.set(i.x,i.h+.015,i.z);
@@ -143,7 +178,10 @@ export function makeEnvironment(scene,ice,pole){
       rayMaterial.uniforms.strength.value=low?.55:1;
       rays.forEach((ray,n)=>{ray.visible=camera.position.y<-.2&&(!low||n<3);ray.rotation.set(0,Math.atan2(camera.position.x-ray.position.x,camera.position.z-ray.position.z),-.13);});
       pebbles.count=low?325:650;fans.count=low?Math.floor(gardens.length*3.5):gardens.length*7;
+      clouds.forEach(({cloud,speed,phase})=>{cloud.position.x+=speed*.006;cloud.position.z+=Math.sin(time*.04+phase)*.002;if(cloud.position.x>220)cloud.position.x=-220;cloud.visible=!low||cloud.position.y<50;});
+      mountains.forEach((mountain,n)=>{mountain.visible=!low||n%2===0;});
+      sunGlow.visible=camera.position.y>=-.2&&!low;
     },
-    dispose(){scene.remove(group);ownGeometry.forEach(g=>g.dispose());ownMaterials.forEach(m=>m.dispose());pebbles.dispose();sponges.dispose();fans.dispose();}
+    dispose(){scene.remove(group);ownGeometry.forEach(g=>g.dispose());cloudGeometry.forEach(g=>g.dispose());ownMaterials.forEach(m=>m.dispose());pebbles.dispose();sponges.dispose();fans.dispose();}
   };
 }
