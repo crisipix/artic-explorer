@@ -162,10 +162,12 @@ export function makeEnvironment(scene,ice,pole){
     uniforms:{clock:waterLightTime,strength:{value:1}},
     vertexShader:'varying vec2 vBeam; void main(){vBeam=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
     fragmentShader:`varying vec2 vBeam;uniform float clock;uniform float strength;
-      void main(){float side=pow(max(0.0,sin(vBeam.x*3.14159)),3.0);
-      float ends=smoothstep(0.0,.18,vBeam.y)*(1.0-smoothstep(.8,1.0,vBeam.y));
-      float shimmer=.8+.2*sin(vBeam.y*18.0-clock*.6);
-      gl_FragColor=vec4(.44,.8,.73,side*ends*shimmer*.075*strength);}`});
+      void main(){float x=sin(vBeam.x*3.14159);float shaft=pow(max(0.0,x),2.2);
+      float sideLobe=pow(max(0.0,sin(vBeam.x*6.28318+1.1)),8.0)*.22;
+      float ends=smoothstep(0.0,.12,vBeam.y)*(1.0-smoothstep(.72,1.0,vBeam.y));
+      float drift=.82+.18*sin(vBeam.y*16.0-clock*.55)+.08*sin(vBeam.y*43.0+clock*1.3);
+      float sparkle=pow(max(0.0,sin(vBeam.x*19.0+clock)*sin(vBeam.y*11.0-clock*.7)),10.0)*.16;
+      gl_FragColor=vec4(.47,.84,.78,(shaft+sideLobe)*ends*drift*.06*strength+sparkle*ends*.06*strength);}`});
   const rayGeo=new T.PlaneGeometry(1,1),rays=[];
   for(const [x,z,width] of [[-9,-22,4],[12,-38,5],[-26,-49,3.5],[38,32,5],[62,-12,4],[-48,8,5],[8,32,4],[31,-5,3]]){
     if(ice.some(i=>Math.hypot(x-i.x,z-i.z)<i.r+1))continue;

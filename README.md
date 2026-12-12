@@ -63,6 +63,7 @@ Each polar region contains:
 - **Crabs** move along the deep ocean floor. Swim close to a crab garden to add it to your field notes.
 - Fish schools, seals, and icebergs. Antarctic colonies have penguins; Arctic ice has polar bears and walruses. Your playable penguin is a fictional northern visitor.
 - Icebergs have layered snow, ridges, blue fracture lines, visible horizontal strata, and faceted submerged bases. Distant mountains, drifting clouds, and a warm sun halo frame the surface. Below the surface, rippled sand, pebbles, sponges, sea fans, and moving shafts of polar sunlight add depth. Low graphics reduces decorative detail and light effects for smoother play.
+- Seabed rocks use denser faceted meshes with wet shading, the water surface combines broad swell and fine chop highlights, and animals use smoother higher-detail silhouettes. Underwater light shafts fade and shimmer through the water.
 
 The home ice can grow a three-stage igloo from fish milestones. Enter it from the front opening to find a bed, shelf, warm lamps, and comfort items as they unlock. The starting iceberg is safe. Map dots: red = predators, blue = peaceful whales, orange triangle = you; small gold/mint dots = hoops.
 

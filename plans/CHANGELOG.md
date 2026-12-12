@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-11 — FEAT-019 rocks, water, rays and animal detail validated
+
+Improved seabed rocks with denser faceted geometry and wet material variation, layered the water surface with swell and chop highlights, refined animated underwater rays, and increased animal/fish mesh detail. All 20 regression tests, build checks, and five browser suites pass.
+
+## 2026-12-11 — FEAT-019 rocks, water, rays and animal detail requested
+
+Logged a request to improve the realism of seabed rocks, surface water, underwater light rays, and animal meshes while preserving gameplay and the Low quality path. Implementation and validation are in progress.
+
 ## 2026-12-07 — FEAT-016 mountains and sky detail requested
 
 Added seeded polar mountain silhouettes beyond the play boundary, blue iceberg strata, drifting cloud groups, and a warm layered sun halo. Low graphics trims decorative density; all regression, build, and browser suites pass.

@@ -94,6 +94,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-016 | Add mountains, iceberg layers, clouds and sun detail | Done | Distant low-poly polar mountains, non-colliding iceberg strata, drifting cloud groups, and a layered sun halo. Low graphics trims decorative density; collision, controls, saves, build, and browser checks pass. |
 | FEAT-017 | Build and enter a fish-earned igloo with mobile fishing | Done | Fish milestones at 10, 20, and 30 points unlock the shelter, bed/shelf, and warm lights/comforts. The igloo is enterable at starting ice, saves migrate safely, and the mobile Fish action collects the nearest reachable fish without interrupting joystick steering. 20 regression tests and all five browser suites pass. |
 | FEAT-018 | Add compact HUD and expandable bottom options | Done | Compact HUD hides expedition and field-note panels plus tracker detail while keeping health visible. More options reveals or hides the bottom action row, including fullscreen, without affecting gameplay, mobile controls, or saves. 20 regression tests and all five browser suites pass. |
+| FEAT-019 | Increase realism of rocks, water, light rays and animals | Done | Faceted rocks, layered water motion and reflections, softer animated underwater rays, and higher-detail animal meshes preserve gameplay, low-quality mode, and performance checks. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 
