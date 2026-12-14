@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-029 seal eyes validated
+
+Moved seal eyes forward onto the head surface and added small white catchlights for underwater visibility. All validation suites pass.
+
+## 2026-12-13 — FEAT-029 seal eyes requested
+
+Logged a correction to move seal eyes onto the visible head surface and add catchlights.
+
 ## 2026-12-13 — FEAT-028 realistic seals validated
 
 Reshaped seals with fuller low-poly torsos, distinct heads and muzzles, visible eyes, front and rear flippers, and subtle spotted markings. Existing habitat, discovery, collision and rescue behavior remains intact; all validation suites pass.

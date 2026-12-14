@@ -104,6 +104,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-026 | Add flat triangular fish fins | Done | Add compact body-colored triangular pectoral and dorsal fins with stable underwater shading, without restoring black rod artifacts or changing fish gameplay. All 20 regression tests and five browser suites pass. |
 | FEAT-027 | Flatten fish tail lobes | Done | Replace rounded tail balls with two compact triangular tail fins using stable body-colored shading and preserve fish movement and collection behavior. All 20 regression tests and five browser suites pass. |
 | FEAT-028 | Make seals more realistic | Done | Seals gain a fuller torso, distinct head and muzzle, visible eyes, front flippers and rear flippers while preserving habitat, discovery, collision and rescue behavior. All 20 regression tests and five browser suites pass. |
+| FEAT-029 | Make seal eyes visible | Done | Move seal eyes to the head surface and add small catchlights so they remain visible in underwater views. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 
