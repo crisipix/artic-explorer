@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-021 fish silhouette refinement validated
+
+Replaced oversized fin cones with compact swept triangular fins, a narrow tail stem, and a vertical forked tail. Fish now read as fish instead of airplane-like shapes; gameplay and all validation suites pass.
+
+## 2026-12-13 — FEAT-021 fish silhouette refinement requested
+
+Reference images showed the new fins reading as airplane wings. Logged a refinement to make fish profiles more natural with compact swept fins and vertical forked tails while preserving gameplay.
+
 ## 2026-12-13 — FEAT-020 realistic fish detail validated
 
 Rebuilt fish presentation with tapered bodies, contrasting bellies, visible eyes, paired fins, dorsal fins, and forked tails. Existing targeting, collection, respawn, mobile fishing, saves, and quality modes remain intact. All 20 regression tests and five browser suites pass.

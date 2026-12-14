@@ -96,6 +96,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-018 | Add compact HUD and expandable bottom options | Done | Compact HUD hides expedition and field-note panels plus tracker detail while keeping health visible. More options reveals or hides the bottom action row, including fullscreen, without affecting gameplay, mobile controls, or saves. 20 regression tests and all five browser suites pass. |
 | FEAT-019 | Increase realism of rocks, water, light rays and animals | Done | Faceted rocks, layered water motion and reflections, softer animated underwater rays, and higher-detail animal meshes preserve gameplay, low-quality mode, and performance checks. All 20 regression tests and five browser suites pass. |
 | FEAT-020 | Add realistic fish detail, eyes and fins | Done | Fish read as complete animals rather than squid-like silhouettes, with visible eyes, body taper, paired fins and a forked tail while preserving collection, targeting, respawn, mobile fishing and performance checks. All 20 regression tests and five browser suites pass. |
+| FEAT-021 | Refine fish silhouettes from reference images | Done | Fish have compact swept fins, a narrow tail stem and a vertical forked tail so they read as fish rather than aircraft, with eyes and collection behavior preserved. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 
