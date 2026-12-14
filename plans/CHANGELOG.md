@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-026 triangular fish fins validated
+
+Added compact flat triangular pectoral and dorsal fins using body-colored double-sided materials, keeping the fins visible underwater without the previous black rod artifact. All validation suites pass.
+
+## 2026-12-13 — FEAT-026 triangular fish fins requested
+
+Logged a request to replace the rounded fin-like pieces with flatter triangular pectoral and dorsal fins while keeping the rebuilt fish model free of black rod artifacts.
+
 ## 2026-12-13 — FEAT-025 fish model reset validated
 
 Replaced the prior fish assembly with versioned `fish-model-v2` body, belly, eye, and rounded tail meshes. No fin, cone, triangle, line, or black-material geometry is created by the fish path. All validation suites pass.
