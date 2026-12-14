@@ -103,6 +103,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-025 | Rebuild fish model from scratch | Done | Replace the entire fish assembly with a clean versioned body, belly, eyes and rounded tail model containing no fin or rod meshes, while preserving fish gameplay behavior. All 20 regression tests and five browser suites pass. |
 | FEAT-026 | Add flat triangular fish fins | Done | Add compact body-colored triangular pectoral and dorsal fins with stable underwater shading, without restoring black rod artifacts or changing fish gameplay. All 20 regression tests and five browser suites pass. |
 | FEAT-027 | Flatten fish tail lobes | Done | Replace rounded tail balls with two compact triangular tail fins using stable body-colored shading and preserve fish movement and collection behavior. All 20 regression tests and five browser suites pass. |
+| FEAT-028 | Make seals more realistic | Done | Seals gain a fuller torso, distinct head and muzzle, visible eyes, front flippers and rear flippers while preserving habitat, discovery, collision and rescue behavior. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 

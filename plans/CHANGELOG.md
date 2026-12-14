@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-028 realistic seals validated
+
+Reshaped seals with fuller low-poly torsos, distinct heads and muzzles, visible eyes, front and rear flippers, and subtle spotted markings. Existing habitat, discovery, collision and rescue behavior remains intact; all validation suites pass.
+
+## 2026-12-13 — FEAT-028 realistic seals requested
+
+Logged a request to reshape seals toward the supplied polar-animal reference with a fuller body, distinct head, muzzle, eyes, and flippers.
+
 ## 2026-12-13 — FEAT-027 triangular tail fins validated
 
 Replaced rounded tail balls with two compact triangular tail fins using the same body-colored double-sided material. All validation suites pass.
