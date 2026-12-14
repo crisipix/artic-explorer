@@ -97,6 +97,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-019 | Increase realism of rocks, water, light rays and animals | Done | Faceted rocks, layered water motion and reflections, softer animated underwater rays, and higher-detail animal meshes preserve gameplay, low-quality mode, and performance checks. All 20 regression tests and five browser suites pass. |
 | FEAT-020 | Add realistic fish detail, eyes and fins | Done | Fish read as complete animals rather than squid-like silhouettes, with visible eyes, body taper, paired fins and a forked tail while preserving collection, targeting, respawn, mobile fishing and performance checks. All 20 regression tests and five browser suites pass. |
 | FEAT-021 | Refine fish silhouettes from reference images | Done | Fish have compact swept fins, a narrow tail stem and a vertical forked tail so they read as fish rather than aircraft, with eyes and collection behavior preserved. All 20 regression tests and five browser suites pass. |
+| FEAT-022 | Remove dark rod-like fish fins | Done | Replace the edge-on pectoral fin triangles with compact attached fins that remain visible as fins without black rods or airplane-like bars. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 

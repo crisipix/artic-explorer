@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-022 dark fish rods correction validated
+
+Removed the edge-on pectoral fin triangles that appeared as dark rods and replaced them with small body-colored attached fins. All regression, build, and browser suites pass.
+
+## 2026-12-13 — FEAT-022 dark fish rods correction requested
+
+Logged a correction after review showed the pectoral fin triangles rendering as dark rods. They will be replaced with compact attached fins.
+
 ## 2026-12-13 — FEAT-021 fish silhouette refinement validated
 
 Replaced oversized fin cones with compact swept triangular fins, a narrow tail stem, and a vertical forked tail. Fish now read as fish instead of airplane-like shapes; gameplay and all validation suites pass.
