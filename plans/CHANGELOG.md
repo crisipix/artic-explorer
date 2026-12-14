@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-023 remaining black fish bars validated
+
+Removed all triangle-based dorsal and tail fin meshes and replaced them with compact body-colored rounded lobes. Fish no longer produce unexplained black rods in underwater views; all validation suites pass.
+
+## 2026-12-13 — FEAT-023 remaining black fish bars requested
+
+Logged a follow-up after review found the remaining triangle-based dorsal/tail meshes still appearing as black rods underwater. They will be replaced with compact body-colored pieces.
+
 ## 2026-12-13 — FEAT-022 dark fish rods correction validated
 
 Removed the edge-on pectoral fin triangles that appeared as dark rods and replaced them with small body-colored attached fins. All regression, build, and browser suites pass.
