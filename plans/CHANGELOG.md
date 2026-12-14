@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-027 triangular tail fins validated
+
+Replaced rounded tail balls with two compact triangular tail fins using the same body-colored double-sided material. All validation suites pass.
+
+## 2026-12-13 — FEAT-027 triangular tail fins requested
+
+Logged a refinement to replace the rounded fish tail lobes with flatter triangular fins.
+
 ## 2026-12-13 — FEAT-026 triangular fish fins validated
 
 Added compact flat triangular pectoral and dorsal fins using body-colored double-sided materials, keeping the fins visible underwater without the previous black rod artifact. All validation suites pass.
