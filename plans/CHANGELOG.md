@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-020 realistic fish detail validated
+
+Rebuilt fish presentation with tapered bodies, contrasting bellies, visible eyes, paired fins, dorsal fins, and forked tails. Existing targeting, collection, respawn, mobile fishing, saves, and quality modes remain intact. All 20 regression tests and five browser suites pass.
+
+## 2026-12-13 — FEAT-020 realistic fish detail requested
+
+Logged a request to replace the squid-like fish silhouette with detailed fish bodies, eyes, fins, and tails while preserving existing fish gameplay. Implementation and validation are in progress.
+
 ## 2026-12-11 — FEAT-019 rocks, water, rays and animal detail validated
 
 Improved seabed rocks with denser faceted geometry and wet material variation, layered the water surface with swell and chop highlights, refined animated underwater rays, and increased animal/fish mesh detail. All 20 regression tests, build checks, and five browser suites pass.
