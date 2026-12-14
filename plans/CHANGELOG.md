@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-025 fish model reset validated
+
+Replaced the prior fish assembly with versioned `fish-model-v2` body, belly, eye, and rounded tail meshes. No fin, cone, triangle, line, or black-material geometry is created by the fish path. All validation suites pass.
+
+## 2026-12-13 — FEAT-025 fish model reset requested
+
+Logged a full fish-model reset after black rods continued appearing in deployed screenshots. The replacement will contain only body, belly, eyes and rounded tail meshes.
+
 ## 2026-12-13 — FEAT-024 pectoral fin artifacts validated
 
 Removed pectoral fin meshes entirely so stale or edge-on fin geometry cannot render as black rods. Fish retain eyes, belly detail, body shape and rounded tail lobes; all validation suites pass.
