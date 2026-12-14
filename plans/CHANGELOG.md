@@ -1,5 +1,13 @@
 # Running changelog
 
+## 2026-12-13 — FEAT-024 pectoral fin artifacts validated
+
+Removed pectoral fin meshes entirely so stale or edge-on fin geometry cannot render as black rods. Fish retain eyes, belly detail, body shape and rounded tail lobes; all validation suites pass.
+
+## 2026-12-13 — FEAT-024 pectoral fin artifacts requested
+
+Logged a follow-up to remove the remaining pectoral fin pieces entirely so an older or cached renderer cannot show them as black rods.
+
 ## 2026-12-13 — FEAT-023 remaining black fish bars validated
 
 Removed all triangle-based dorsal and tail fin meshes and replaced them with compact body-colored rounded lobes. Fish no longer produce unexplained black rods in underwater views; all validation suites pass.

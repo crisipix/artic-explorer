@@ -99,6 +99,7 @@ Reference: Space Explorer plans/MOBILE-PWA-PLAYBOOK.md and ARTIC-EXPLORER-MIGRAT
 | FEAT-021 | Refine fish silhouettes from reference images | Done | Fish have compact swept fins, a narrow tail stem and a vertical forked tail so they read as fish rather than aircraft, with eyes and collection behavior preserved. All 20 regression tests and five browser suites pass. |
 | FEAT-022 | Remove dark rod-like fish fins | Done | Replace the edge-on pectoral fin triangles with compact attached fins that remain visible as fins without black rods or airplane-like bars. All 20 regression tests and five browser suites pass. |
 | FEAT-023 | Remove remaining black fish fin bars | Done | Eliminate edge-on triangle fin meshes entirely and use compact body-colored dorsal and tail lobes so fish contain no unexplained black rods. All 20 regression tests and five browser suites pass. |
+| FEAT-024 | Remove all pectoral fin artifacts | Done | Fish no longer create any pectoral fin mesh, eliminating the stale black rod silhouette while retaining eyes, belly, body shape and rounded tail lobes. All 20 regression tests and five browser suites pass. |
 
 Copy this block for each new small request:
 
